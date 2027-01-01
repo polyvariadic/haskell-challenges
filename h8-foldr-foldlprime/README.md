@@ -2,7 +2,7 @@
 
 This is a challenge to solve with Haskell. Check out the [readme of the whole project](../README.md) first if you haven't already.
 
-It is well-known that `foldl'` can be and [is](https://hackage.haskell.org/package/base-4.12.0.0/docs/src/Data.Foldable.html#foldl%27) defined in terms of `foldr` (even though it's a [harder thing](https://github.com/effectfully-ou/haskell-challenges/tree/master/h6-indexed-folds) to do when there are indices involved). Your today's task is to define `foldr` in terms of `foldl'`. That is, go to [src/Lib.hs](./src/Lib.hs) and define the properly lazy right fold
+It is well-known that `foldl'` can be and [is](https://hackage.haskell.org/package/base-4.12.0.0/docs/src/Data.Foldable.html#foldl%27) defined in terms of `foldr` (even though it's a [harder thing](https://github.com/polyvariadic/haskell-challenges/tree/master/h6-indexed-folds) to do when there are indices involved). Your today's task is to define `foldr` in terms of `foldl'`. That is, go to [src/Lib.hs](./src/Lib.hs) and define the properly lazy right fold
 
 ```haskell
 foldr :: Foldable t => (a -> b -> b) -> b -> t a -> b
